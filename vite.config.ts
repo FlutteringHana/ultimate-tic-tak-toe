@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   plugins: [react()],
   // Relative asset base ensures seamless deployment on root domains, GitHub Pages subpaths, or object storage
-  base: "./",
+  base: "ultimate-tic-tak-toe",
   build: {
     outDir: "dist",
     sourcemap: false,
